@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="38" viewBox="0 0 193 38" role="img" aria-label="AI-Assisted Development">
+<title>AI-Assisted Development</title>
+<defs>
+  <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#453b5d"/><stop offset="1" stop-color="#29233d"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c0a3ed"/><stop offset="1" stop-color="#8066ad"/></linearGradient>
+  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="187" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="188" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H182" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<g fill="none" stroke="#d3b6ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 13h-3v12h3m14-12h3v12h-3"/><rect x="15" y="11" width="10" height="14" rx="3" fill="#c6a9ff" fill-opacity=".13"/><path d="M18 16h4m-4 4h4M20 7v4"/></g>
+<text x="39" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="700" fill="#f4f6fb">AI-Assisted Development</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="38" viewBox="0 0 76 38" role="img" aria-label="DDD">
+<title>DDD</title>
+<defs>
+  <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#493b5e"/><stop offset="1" stop-color="#2b253f"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c2a5ed"/><stop offset="1" stop-color="#846bb0"/></linearGradient>
+  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="70" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="71" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H65" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<g fill="none" stroke="#d4b8ff" stroke-width="1.6" stroke-linejoin="round"><path d="m20 8 9 5-9 5-9-5 9-5Z" fill="#bba0f4" fill-opacity=".18"/><path d="m11 17 9 5 9-5M11 21l9 5 9-5"/></g>
+<text x="39" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#f4f6fb">DDD</text>
+</svg>

@@ -51,11 +51,21 @@
   <img src="./assets/badges/prometheus.svg" height="38" alt="Prometheus">
 </p>
 
+<h4 align="center">Architecture &amp; Engineering Practices</h4>
+<p align="center">
+  <img src="./assets/badges/microservices.svg" height="38" alt="Microservices">
+  <img src="./assets/badges/event-driven-architecture.svg" height="38" alt="Event-Driven Architecture">
+  <img src="./assets/badges/ddd.svg" height="38" alt="Domain-Driven Design">
+  <img src="./assets/badges/clean-architecture.svg" height="38" alt="Clean Architecture">
+  <img src="./assets/badges/tdd.svg" height="38" alt="Test-Driven Development">
+</p>
+
 <h4 align="center">AI &amp; Agentic Development</h4>
 <p align="center">
   <img src="./assets/badges/llms.svg" height="38" alt="Large Language Models">
   <img src="./assets/badges/ai-agents.svg" height="38" alt="AI Agents">
   <img src="./assets/badges/agentic-workflows.svg" height="38" alt="Agentic Workflows">
+  <img src="./assets/badges/ai-assisted-development.svg" height="38" alt="AI-Assisted Development">
 </p>
 
 <h4 align="center">Testing &amp; Tools</h4>

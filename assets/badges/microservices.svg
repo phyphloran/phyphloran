@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="38" viewBox="0 0 134 38" role="img" aria-label="Microservices">
+<title>Microservices</title>
+<defs>
+  <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#35415f"/><stop offset="1" stop-color="#202b42"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9aafd9"/><stop offset="1" stop-color="#63799f"/></linearGradient>
+  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="128" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="129" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H123" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<g fill="none" stroke="#b6c8ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 13h12M21 13v11M15 13l-4 9m16-9 4 9"/><rect x="11" y="9" width="8" height="8" rx="2" fill="#9fb7ff" fill-opacity=".22"/><rect x="23" y="9" width="8" height="8" rx="2" fill="#9fb7ff" fill-opacity=".22"/><rect x="17" y="21" width="8" height="8" rx="2" fill="#9fb7ff" fill-opacity=".22"/></g>
+<text x="39" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="12.8" font-weight="700" fill="#f4f6fb">Microservices</text>
+</svg>

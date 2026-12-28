@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="38" viewBox="0 0 76 38" role="img" aria-label="TDD">
+<title>TDD</title>
+<defs>
+  <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#3b4e43"/><stop offset="1" stop-color="#25342e"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a3d2ad"/><stop offset="1" stop-color="#6f9d79"/></linearGradient>
+  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="70" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="71" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H65" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<g fill="none" stroke="#a8ddb9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="19" r="10"/><path d="m15 19 3.2 3.2L25 15.5"/></g>
+<text x="39" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="700" fill="#f4f6fb">TDD</text>
+</svg>
