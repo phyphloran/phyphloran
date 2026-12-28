@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" role="img" aria-label="Keycloak">
+<title>Keycloak</title>
+<defs><linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#384a58"/><stop offset="1" stop-color="#202a36"/></linearGradient><linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8bbdc7"/><stop offset="1" stop-color="#618391"/></linearGradient><linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="3" y="4" width="106" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="107" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H101" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<svg x="12" y="10" width="18" height="18" viewBox="0 0 24 24" fill="#9ed7df" color="#9ed7df"><path d="m18.742 1.182-12.493.002C4.155 4.784 2.079 8.393 0 12.002c2.071 3.612 4.162 7.214 6.252 10.816l12.49-.004 3.089-5.404h2.158v-.002H24L23.996 6.59h-2.168zM8.327 4.792h2.081l1.04 1.8-3.12 5.413 3.117 5.403-1.035 1.81H8.327a2047.566 2047.566 0 0 0-4.168-7.204C5.547 9.606 6.937 7.2 8.327 4.792Zm6.241 0 2.086.003c1.393 2.405 2.78 4.813 4.166 7.222l-4.167 7.2h-2.08c-.382-.562-1.038-1.808-1.038-1.808l3.123-5.405-3.124-5.413z" /></svg>
+<text x="38" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#f4f6fb">Keycloak</text>
+</svg>

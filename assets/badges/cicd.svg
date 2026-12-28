@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="38" viewBox="0 0 89 38" role="img" aria-label="CI/CD">
+<title>CI/CD</title>
+<defs><linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#384960"/><stop offset="1" stop-color="#202a39"/></linearGradient><linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8bbbe2"/><stop offset="1" stop-color="#6182a1"/></linearGradient><linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="3" y="4" width="83" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="84" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H78" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<svg x="12" y="10" width="18" height="18" viewBox="0 0 24 24" fill="#9ed4ff" color="#9ed4ff"><path d="M12 12 9.4 8.8C5.7 4.1.5 7.8 2.2 12.8c1.2 3.9 5.2 4.6 7.6 1.6l4.4-5.8c2.4-3 6.4-2.3 7.6 1.6 1.7 5-3.5 8.7-7.2 4L12 12Z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<text x="38" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#f4f6fb">CI/CD</text>
+</svg>

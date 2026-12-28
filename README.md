@@ -1,39 +1,68 @@
 <div align="center">
-  <img src="header.png" alt="Header Image" style="width: 100%; height: auto;">
+  <img src="./assets/banner.svg" width="100%" alt="Midnight mountains and an abstract coding terminal">
+  <h3>Ivan Mareev</h3>
+  <p><strong>Java / Kotlin Backend Developer</strong></p>
 </div>
 
-<h3 align="center">⚡️Stack⚡️</h3>
+<h3 align="center">Tech Stack</h3>
 
-<div align="center">
-    <img src="https://img.shields.io/badge/Java-808080?style=&logo=openjdk&logoColor=white" alt="Java">
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=&logo=amazon-aws&logoColor=white" alt="AWS">
-    <img src="https://img.shields.io/badge/Docker-2CA5E0?style=&logo=docker&logoColor=white" alt="Docker">
-    <img src="https://img.shields.io/badge/Spring-6DB33F?style=&logo=spring&logoColor=white" alt="Spring">
-    <img src="https://img.shields.io/badge/GIT-E44C30?style=&logo=git&logoColor=white" alt="Git">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=&logo=github&logoColor=white" alt="GitHub">
-    <img src="https://img.shields.io/badge/Redis-DC382D?style=&logo=redis&logoColor=white" alt="Redis">
-    <img src="https://img.shields.io/badge/Kafka-231F20?style=&logo=apachekafka&logoColor=white" alt="Kafka">
-    <img src="https://img.shields.io/badge/JMeter-DB8C2E?style=&logo=apachejmeter&logoColor=white" alt="JMeter">
-    <img src="https://img.shields.io/badge/CI/CD-00A2E8?style=&logo=travis&logoColor=white" alt="CI/CD">
-    <img src="https://img.shields.io/badge/GitLab-FC6D26?style=&logo=gitlab&logoColor=white" alt="GitLab">
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=&logo=github-actions&logoColor=white" alt="GitHub Actions">
-    <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=&logo=amazons3&logoColor=white" alt="S3">
-    <img src="https://img.shields.io/badge/Junit-25A162?style=&logo=junit5&logoColor=white" alt="Junit">
-    <img src="https://img.shields.io/badge/Mockito-8D6E63?style=&logo=mockito&logoColor=white" alt="Mockito">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=&logo=postman&logoColor=white" alt="Postman">
-    <img src="https://img.shields.io/badge/REST_API-61DAFB?style=&logo=rest&logoColor=black" alt="REST API">
-    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=&logo=swagger&logoColor=white" alt="Swagger">
-</div>
+<h4 align="center">Backend &amp; Frameworks</h4>
+<p align="center">
+  <img src="./assets/badges/java.svg" height="38" alt="Java">
+  <img src="./assets/badges/kotlin.svg" height="38" alt="Kotlin">
+  <img src="./assets/badges/spring.svg" height="38" alt="Spring">
+  <img src="./assets/badges/spring-boot.svg" height="38" alt="Spring Boot">
+  <img src="./assets/badges/spring-mvc.svg" height="38" alt="Spring MVC">
+  <img src="./assets/badges/spring-data-jpa.svg" height="38" alt="Spring Data JPA">
+  <img src="./assets/badges/spring-security.svg" height="38" alt="Spring Security">
+  <img src="./assets/badges/hibernate.svg" height="38" alt="Hibernate">
+  <img src="./assets/badges/jmix.svg" height="38" alt="Jmix">
+</p>
 
+<h4 align="center">Data &amp; Messaging</h4>
+<p align="center">
+  <img src="./assets/badges/postgresql.svg" height="38" alt="PostgreSQL">
+  <img src="./assets/badges/redis.svg" height="38" alt="Redis">
+  <img src="./assets/badges/kafka.svg" height="38" alt="Kafka">
+  <img src="./assets/badges/liquibase.svg" height="38" alt="Liquibase">
+</p>
 
-<h3 align="center">💬 Follow me 💬</h3>
+<h4 align="center">API &amp; Identity</h4>
+<p align="center">
+  <img src="./assets/badges/rest-api.svg" height="38" alt="REST API">
+  <img src="./assets/badges/swagger.svg" height="38" alt="Swagger">
+  <img src="./assets/badges/keycloak.svg" height="38" alt="Keycloak">
+</p>
 
-<div align="center">
-    <a href="https://t.me/phyphloran">
-        <img src="https://img.shields.io/badge/Telegram-0080ff?style=&logo=telegram&logoColor=white" alt="Telegram">
-    </a>
-    <a href="https://vk.me/lvmar">
-        <img src="https://img.shields.io/badge/Vkontakte-2CA5E0?style=&logo=vk&logoColor=white" alt="Vkontakte">
-    </a>
-</div>
+<h4 align="center">Cloud &amp; DevOps</h4>
+<p align="center">
+  <img src="./assets/badges/aws.svg" height="38" alt="AWS">
+  <img src="./assets/badges/amazon-s3.svg" height="38" alt="Amazon S3">
+  <img src="./assets/badges/docker.svg" height="38" alt="Docker">
+  <img src="./assets/badges/kubernetes.svg" height="38" alt="Kubernetes">
+  <img src="./assets/badges/git.svg" height="38" alt="Git">
+  <img src="./assets/badges/gitlab.svg" height="38" alt="GitLab">
+  <img src="./assets/badges/github-actions.svg" height="38" alt="GitHub Actions">
+  <img src="./assets/badges/cicd.svg" height="38" alt="CI/CD">
+</p>
+
+<h4 align="center">Observability</h4>
+<p align="center">
+  <img src="./assets/badges/elk-stack.svg" height="38" alt="ELK Stack">
+  <img src="./assets/badges/grafana.svg" height="38" alt="Grafana">
+  <img src="./assets/badges/prometheus.svg" height="38" alt="Prometheus">
+</p>
+
+<h4 align="center">Testing &amp; Tools</h4>
+<p align="center">
+  <img src="./assets/badges/junit.svg" height="38" alt="JUnit">
+  <img src="./assets/badges/mockito.svg" height="38" alt="Mockito">
+  <img src="./assets/badges/jmeter.svg" height="38" alt="JMeter">
+  <img src="./assets/badges/postman.svg" height="38" alt="Postman">
+</p>
+
+<h3 align="center">Connect</h3>
+<p align="center">
+  <a href="https://t.me/phyphloran"><img src="./assets/badges/telegram.svg" height="38" alt="Telegram"></a>
+  <a href="https://vk.me/lvmar"><img src="./assets/badges/vk.svg" height="38" alt="VKontakte"></a>
+</p>
