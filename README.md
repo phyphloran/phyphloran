@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Midnight mountains and an abstract coding terminal">
-  <h3>Ivan Mareev</h3>
-  <p><strong>Java / Kotlin Backend Developer</strong></p>
+  <img src="./assets/banner.svg" width="100%" alt="Ivan Mareev — Java / Kotlin Backend Developer">
 </div>
 
 <h3 align="center">Tech Stack</h3>
@@ -51,6 +49,13 @@
   <img src="./assets/badges/elk-stack.svg" height="38" alt="ELK Stack">
   <img src="./assets/badges/grafana.svg" height="38" alt="Grafana">
   <img src="./assets/badges/prometheus.svg" height="38" alt="Prometheus">
+</p>
+
+<h4 align="center">AI &amp; Agentic Development</h4>
+<p align="center">
+  <img src="./assets/badges/llms.svg" height="38" alt="Large Language Models">
+  <img src="./assets/badges/ai-agents.svg" height="38" alt="AI Agents">
+  <img src="./assets/badges/agentic-workflows.svg" height="38" alt="Agentic Workflows">
 </p>
 
 <h4 align="center">Testing &amp; Tools</h4>

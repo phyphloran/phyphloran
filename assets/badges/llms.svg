@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="38" viewBox="0 0 82 38" role="img" aria-label="LLMs">
+<title>LLMs</title>
+<defs>
+  <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#3e3658"/><stop offset="1" stop-color="#25223d"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#bba4f4"/><stop offset="1" stop-color="#7763a7"/></linearGradient>
+  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="3" y="4" width="76" height="31" rx="9" fill="#060813" fill-opacity=".26"/>
+<rect x="2.5" y="3" width="77" height="31.5" rx="8" fill="url(#glass)" stroke="url(#edge)" stroke-width="1"/>
+<path d="M11 4.1H71" stroke="url(#shine)" stroke-width=".8" stroke-linecap="round"/>
+<g fill="none" stroke="#c4a8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 13 12 22M17 13l7 9M12 22h12"/><circle cx="17" cy="12" r="3.2" fill="#c4a8ff" stroke="none"/><circle cx="11.5" cy="23" r="2.4"/><circle cx="24.5" cy="23" r="2.4"/>
+</g>
+<text x="39" y="23.45" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#f4f6fb">LLMs</text>
+</svg>
